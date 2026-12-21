@@ -1,4 +1,4 @@
-# Global clean energy shift
+# Global Clean Energy Analytics and Forecasting
 
 An end-to-end data project on how the world makes its electricity: a tested pipeline, a SQL warehouse, an analysis, a forecast model and a dashboard. One command rebuilds everything.
 
