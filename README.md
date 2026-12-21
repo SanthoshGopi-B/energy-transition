@@ -1,6 +1,7 @@
 # Global Clean Energy Analytics and Forecasting
 
 An end-to-end data project on how the world makes its electricity: a tested pipeline, a SQL warehouse, an analysis, a forecast model and a dashboard. One command rebuilds everything.
+**[Read the full documentation (PDF)](docs/documentation.pdf)**
 
 **Main finding:** in 2025, wind and solar output grew by 840 TWh while total world output grew by 842 TWh. Fossil-fuel output fell by 41 TWh.
 
