@@ -1,0 +1,14 @@
+feature,mae_increase
+wind_share,0.3207
+wind_solar_share,0.1727
+gain_3y,0.15
+gain_1y,0.0848
+hydro_share,0.0429
+mwh_per_person,0.0221
+coal_share,0.0109
+world_gain_1y,0.0
+nuclear_share,-0.0012
+solar_share,-0.0108
+demand_growth_3y,-0.015
+gas_share,-0.0314
+log_generation,-0.0473

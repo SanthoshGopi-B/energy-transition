@@ -1,0 +1,6 @@
+model,kind,cv_mae,mae,rmse,r2_gain,selected
+No change,baseline,,4.137,6.3749,-0.6335,False
+Repeat the last 3 years,baseline,,3.039,4.9992,-0.0045,False
+Ridge regression,model,1.8246,2.9116,4.4465,0.2053,False
+Random forest,model,1.6199,2.8186,4.4201,0.2147,False
+Gradient boosting,model,1.4984,2.8541,4.6838,0.1182,True
